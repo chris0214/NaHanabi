@@ -2,9 +2,9 @@
 
 给 VRChat PC 地图用的烟花编辑器。内置 47 款烟花和两场演出，可以自己画形状、调升空轨迹，也能在时间轴上安排齐射。
 
-**[下载 NaHanabi.unitypackage](https://github.com/chris0214/NaHanabi/raw/refs/heads/main/NaHanabi.unitypackage)** · [MIT](LICENSE)
+**[下载 NaHanabi.unitypackage](https://github.com/chris0214/NaHanabi/raw/refs/heads/main/NaHanabi.unitypackage)** · [工坊界面](Workshop.png) · [MIT](LICENSE)
 
-在 VRChat Worlds 工程中双击导入，保留默认目录。测试环境为 Unity 2022.3.22f1 和 Worlds SDK 3.10.6。
+用 VRChat Creator Companion 打开 Worlds 工程，双击下载的包导入，保留默认目录。测试环境为 Unity 2022.3.22f1 和 Worlds SDK 3.10.6。
 
 1. 打开 **花火 → 花火工坊**。在 **新作** 里挑一款，点 **加入演出并预览**。
 2. 在 **演出时间轴** 拖动片段改时间，到 **发射位置** 调整位置和角度。
