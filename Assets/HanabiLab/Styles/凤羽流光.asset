@@ -1,0 +1,296 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f9f3ea481685ea459bb159830b7e861, type: 3}
+  m_Name: "\u51E4\u7FBD\u6D41\u5149"
+  m_EditorClassIdentifier:
+  launch:
+    custom: 0
+    drift: 0
+    points: []
+    arrival: []
+    tint: 1
+    color: {r: 1, g: 0.69803923, b: 0.2784314, a: 1}
+    tail: 0.75
+  branches: []
+  competition: 1
+  individualBurn: 1
+  colorSpread: 0.11
+  breakup: 0.14
+  extinction: 1.07
+  optics: 1
+  exposureLength: 1
+  lightSpread: 1
+  filament: 1
+  risingFlowers: 0
+  varyFlight: 1
+  launchSpread: 1.6
+  shear: {x: 1, y: 0.42}
+  gust: 1.15
+  slices: 13
+  seed: 8549
+  fibonacci: 0
+  height: 68
+  dust: 14
+  haze: 0.39
+  scatter: 0.009
+  ascent: 2.384
+  wind: {x: 1.9, y: -0.75}
+  gain: 1
+  layers:
+  - form:
+      shape: 3
+      angles: {x: 0, y: 0, z: -51}
+      offset: {x: 3, y: 0, z: 0}
+      thickness: 0.06
+      branches: 6
+      arc: 16
+      aspect: 1
+      gravity: 1
+      spin: 0
+      delay: 0
+      closed: 1
+      strokeStarts:
+      outline: []
+    id: 1
+    count: 47
+    radius: 96
+    life: 2.6
+    drag: 0.014
+    tail: 1.39
+    change: 0.23
+    start: {r: 1, g: 0.69803923, b: 0.2784314, a: 1}
+    end: {r: 1, g: 0.078431375, b: 0.14901961, a: 1}
+    reveal: {r: 1, g: 0.69803923, b: 0.2784314, a: 1}
+    second: 0.67
+    finale: {r: 1, g: 0.078431375, b: 0.14901961, a: 1}
+    third: 0.88
+    energy: 1.25
+    corona: 0.23
+    cutoff: 0.93
+    glint: 0
+  - form:
+      shape: 3
+      angles: {x: 0, y: 0, z: -69}
+      offset: {x: 3, y: 0, z: 0}
+      thickness: 0.06
+      branches: 6
+      arc: 16
+      aspect: 1
+      gravity: 1
+      spin: 0
+      delay: 0.16
+      closed: 1
+      strokeStarts:
+      outline: []
+    id: 2
+    count: 47
+    radius: 80
+    life: 2.6
+    drag: 0.014
+    tail: 1.3
+    change: 0.23
+    start: {r: 1, g: 0.40784314, b: 0.09411765, a: 1}
+    end: {r: 1, g: 0.078431375, b: 0.14901961, a: 1}
+    reveal: {r: 1, g: 0.40784314, b: 0.09411765, a: 1}
+    second: 0.67
+    finale: {r: 1, g: 0.078431375, b: 0.14901961, a: 1}
+    third: 0.88
+    energy: 1.25
+    corona: 0.23
+    cutoff: 0.93
+    glint: 0
+  - form:
+      shape: 3
+      angles: {x: 0, y: 0, z: -87}
+      offset: {x: 3, y: 0, z: 0}
+      thickness: 0.06
+      branches: 6
+      arc: 16
+      aspect: 1
+      gravity: 1
+      spin: 0
+      delay: 0.32
+      closed: 1
+      strokeStarts:
+      outline: []
+    id: 3
+    count: 47
+    radius: 64
+    life: 2.6
+    drag: 0.014
+    tail: 1.21
+    change: 0.23
+    start: {r: 1, g: 0.078431375, b: 0.14901961, a: 1}
+    end: {r: 1, g: 0.078431375, b: 0.14901961, a: 1}
+    reveal: {r: 1, g: 0.078431375, b: 0.14901961, a: 1}
+    second: 0.67
+    finale: {r: 1, g: 0.078431375, b: 0.14901961, a: 1}
+    third: 0.88
+    energy: 1.25
+    corona: 0.23
+    cutoff: 0.93
+    glint: 0
+  - form:
+      shape: 3
+      angles: {x: 0, y: 0, z: 51}
+      offset: {x: -3, y: 0, z: 0}
+      thickness: 0.06
+      branches: 6
+      arc: 16
+      aspect: 1
+      gravity: 1
+      spin: 0
+      delay: 0
+      closed: 1
+      strokeStarts:
+      outline: []
+    id: 4
+    count: 47
+    radius: 96
+    life: 2.6
+    drag: 0.014
+    tail: 1.39
+    change: 0.23
+    start: {r: 1, g: 0.69803923, b: 0.2784314, a: 1}
+    end: {r: 1, g: 0.078431375, b: 0.14901961, a: 1}
+    reveal: {r: 1, g: 0.69803923, b: 0.2784314, a: 1}
+    second: 0.67
+    finale: {r: 1, g: 0.078431375, b: 0.14901961, a: 1}
+    third: 0.88
+    energy: 1.25
+    corona: 0.23
+    cutoff: 0.93
+    glint: 0
+  - form:
+      shape: 3
+      angles: {x: 0, y: 0, z: 69}
+      offset: {x: -3, y: 0, z: 0}
+      thickness: 0.06
+      branches: 6
+      arc: 16
+      aspect: 1
+      gravity: 1
+      spin: 0
+      delay: 0.16
+      closed: 1
+      strokeStarts:
+      outline: []
+    id: 5
+    count: 47
+    radius: 80
+    life: 2.6
+    drag: 0.014
+    tail: 1.3
+    change: 0.23
+    start: {r: 1, g: 0.40784314, b: 0.09411765, a: 1}
+    end: {r: 1, g: 0.078431375, b: 0.14901961, a: 1}
+    reveal: {r: 1, g: 0.40784314, b: 0.09411765, a: 1}
+    second: 0.67
+    finale: {r: 1, g: 0.078431375, b: 0.14901961, a: 1}
+    third: 0.88
+    energy: 1.25
+    corona: 0.23
+    cutoff: 0.93
+    glint: 0
+  - form:
+      shape: 3
+      angles: {x: 0, y: 0, z: 87}
+      offset: {x: -3, y: 0, z: 0}
+      thickness: 0.06
+      branches: 6
+      arc: 16
+      aspect: 1
+      gravity: 1
+      spin: 0
+      delay: 0.32
+      closed: 1
+      strokeStarts:
+      outline: []
+    id: 6
+    count: 47
+    radius: 64
+    life: 2.6
+    drag: 0.014
+    tail: 1.21
+    change: 0.23
+    start: {r: 1, g: 0.078431375, b: 0.14901961, a: 1}
+    end: {r: 1, g: 0.078431375, b: 0.14901961, a: 1}
+    reveal: {r: 1, g: 0.078431375, b: 0.14901961, a: 1}
+    second: 0.67
+    finale: {r: 1, g: 0.078431375, b: 0.14901961, a: 1}
+    third: 0.88
+    energy: 1.25
+    corona: 0.23
+    cutoff: 0.93
+    glint: 0
+  - form:
+      shape: 3
+      angles: {x: 0, y: 0, z: 0}
+      offset: {x: 0, y: 0, z: 0}
+      thickness: 0.06
+      branches: 6
+      arc: 21
+      aspect: 1
+      gravity: 1
+      spin: 0
+      delay: 0.32
+      closed: 1
+      strokeStarts:
+      outline: []
+    id: 7
+    count: 71
+    radius: 73
+    life: 2.6
+    drag: 0.014
+    tail: 1.1
+    change: 0.23
+    start: {r: 1, g: 0.69803923, b: 0.2784314, a: 1}
+    end: {r: 1, g: 0.9607843, b: 0.89411765, a: 1}
+    reveal: {r: 1, g: 0.69803923, b: 0.2784314, a: 1}
+    second: 0.67
+    finale: {r: 1, g: 0.9607843, b: 0.89411765, a: 1}
+    third: 0.88
+    energy: 1.25
+    corona: 0.23
+    cutoff: 0.84
+    glint: 0
+  - form:
+      shape: 3
+      angles: {x: 0, y: 0, z: 0}
+      offset: {x: 0, y: 0, z: 0}
+      thickness: 0.06
+      branches: 6
+      arc: 121
+      aspect: 1
+      gravity: 1
+      spin: 0
+      delay: 0.54
+      closed: 1
+      strokeStarts:
+      outline: []
+    id: 8
+    count: 62
+    radius: 34
+    life: 2.6
+    drag: 0.014
+    tail: 0.82
+    change: 0.23
+    start: {r: 1, g: 0.40784314, b: 0.09411765, a: 1}
+    end: {r: 1, g: 0.078431375, b: 0.14901961, a: 1}
+    reveal: {r: 1, g: 0.40784314, b: 0.09411765, a: 1}
+    second: 0.67
+    finale: {r: 1, g: 0.078431375, b: 0.14901961, a: 1}
+    third: 0.88
+    energy: 1.25
+    corona: 0.23
+    cutoff: 0.84
+    glint: 0

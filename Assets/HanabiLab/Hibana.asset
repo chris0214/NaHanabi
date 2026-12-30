@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f9f3ea481685ea459bb159830b7e861, type: 3}
+  m_Name: Hibana
+  m_EditorClassIdentifier:
+  competition: 1
+  individualBurn: 1
+  colorSpread: 0.14
+  breakup: 0.48
+  extinction: 1.07
+  optics: 1
+  exposureLength: 1
+  lightSpread: 1
+  filament: 1
+  risingFlowers: 0
+  varyFlight: 1
+  launchSpread: 1.6
+  shear: {x: 1, y: 0.42}
+  gust: 1.15
+  slices: 13
+  seed: 2026
+  fibonacci: 0
+  height: 122
+  dust: 22
+  haze: 0.74
+  scatter: 0.031
+  ascent: 4.55
+  wind: {x: 1.9, y: -0.75}
+  gain: 1
+  layers:
+  - id: 1
+    count: 495
+    radius: 82
+    life: 3.19
+    drag: 0.024
+    tail: 0.57
+    change: 0.462
+    start: {r: 1, g: 0.7137255, b: 0.63529414, a: 1}
+    end: {r: 1, g: 0.12941177, b: 0.30588236, a: 1}
+    reveal: {r: 0.46666667, g: 0.60784316, b: 1, a: 1}
+    second: 0.691
+    finale: {r: 0.7607843, g: 0.70980394, b: 0.5764706, a: 1}
+    third: 0.882
+    energy: 1.18
+    corona: 0.10
+    cutoff: 0.469
+    glint: 0
+  - id: 2
+    count: 286
+    radius: 51
+    life: 3.12
+    drag: 0.02
+    tail: 0.22
+    change: 0.378
+    start: {r: 1, g: 0.4627451, b: 0.5803922, a: 1}
+    end: {r: 0.99607843, g: 0.827451, b: 0.70980394, a: 1}
+    reveal: {r: 0.9098039, g: 0.95686275, b: 1, a: 1}
+    second: 0.68
+    finale: {r: 0.84313726, g: 0.5764706, b: 0.3764706, a: 1}
+    third: 0.89
+    energy: 1.32
+    corona: 1.25
+    cutoff: 0.32
+    glint: 0
+  - id: 3
+    count: 136
+    radius: 31
+    life: 3.16
+    drag: 0.018
+    tail: 0.14
+    change: 0.27
+    start: {r: 1, g: 0.9372549, b: 0.8, a: 1}
+    end: {r: 0.95686275, g: 0.7372549, b: 0.64705884, a: 1}
+    reveal: {r: 0.5254902, g: 0.6666667, b: 1, a: 1}
+    second: 0.56
+    finale: {r: 0.9764706, g: 0.78431374, b: 0.5686275, a: 1}
+    third: 0.82
+    energy: 1.17
+    corona: 1.10
+    cutoff: 0.23
+    glint: 0.41
+  - id: 4
+    count: 49
+    radius: 15
+    life: 3.04
+    drag: 0.017
+    tail: 0.08
+    change: 0.265
+    start: {r: 1, g: 0.8, b: 0.5686275, a: 1}
+    end: {r: 1, g: 0.93333334, b: 0.93333334, a: 1}
+    reveal: {r: 1, g: 0.32941177, b: 0.46666667, a: 1}
+    second: 0.56
+    finale: {r: 0.9137255, g: 0.5921569, b: 0.34509805, a: 1}
+    third: 0.81
+    energy: 1.23
+    corona: 1.25
+    cutoff: 0.16
+    glint: 0

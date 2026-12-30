@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c7d70ff685f6174987405913814cfc6, type: 3}
+  m_Name: "\u590F\u591C\u7EC4\u66F2"
+  m_EditorClassIdentifier:
+  cues:
+  - shell: {fileID: 11400000, guid: 0f53fc887efd26440a8f0f2fb135e878, type: 2}
+    label: "\u5E8F \xB7 \u53CC\u73AF"
+    time: 0
+    tilt: 0
+    yaw: 0
+    fan: 0
+    spacing: 0
+    interval: 0
+    lineAngle: 0
+    count: 1
+    route: 0
+    muted: 0
+    pad: {x: 0, y: 0, z: 0}
+  - shell: {fileID: 11400000, guid: a1e776295b5f5c448847a3aa4d4668ff, type: 2}
+    label: "\u5DE6\u53F3\u547C\u5E94"
+    time: 3.2
+    tilt: 0
+    yaw: 0
+    fan: 38
+    spacing: 116
+    interval: 0
+    lineAngle: 0
+    count: 2
+    route: 1
+    muted: 0
+    pad: {x: 0, y: 0, z: 8}
+  - shell: {fileID: 11400000, guid: 848bc2845fb8e1d45b71065567406ded, type: 2}
+    label: "\u7261\u4E39\u9010\u6B21\u5F00"
+    time: 6.6
+    tilt: 0
+    yaw: 0
+    fan: 54
+    spacing: 65
+    interval: 0.42
+    lineAngle: 0
+    count: 3
+    route: 4
+    muted: 0
+    pad: {x: 0, y: 0, z: 24}
+  - shell: {fileID: 11400000, guid: 0f53fc887efd26440a8f0f2fb135e878, type: 2}
+    label: "\u53CC\u73AF\u8FD4\u573A"
+    time: 11
+    tilt: 0
+    yaw: 0
+    fan: 26
+    spacing: 204
+    interval: 0
+    lineAngle: 0
+    count: 2
+    route: 6
+    muted: 0
+    pad: {x: 0, y: 0, z: 18}
+  - shell: {fileID: 11400000, guid: 09cd052bc6b0ead4fb570d3e4db998a9, type: 2}
+    label: "\u7EC8\u7AE0 \xB7 \u91D1\u5343\u8F6E"
+    time: 14.2
+    tilt: 0
+    yaw: 0
+    fan: 0
+    spacing: 0
+    interval: 0
+    lineAngle: 0
+    count: 1
+    route: 2
+    muted: 0
+    pad: {x: -0, y: -0, z: -16}
+  - shell: {fileID: 11400000, guid: a1e776295b5f5c448847a3aa4d4668ff, type: 2}
+    label: "\u7EC8\u7AE0 \xB7 \u4E24\u7FFC"
+    time: 14.2
+    tilt: 0
+    yaw: 0
+    fan: 47
+    spacing: 210
+    interval: 0
+    lineAngle: 0
+    count: 2
+    route: 8
+    muted: 0
+    pad: {x: 0, y: 0, z: 26}
+  sky: 1

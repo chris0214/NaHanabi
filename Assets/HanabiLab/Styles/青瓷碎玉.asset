@@ -1,0 +1,161 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f9f3ea481685ea459bb159830b7e861, type: 3}
+  m_Name: "\u9752\u74F7\u788E\u7389"
+  m_EditorClassIdentifier:
+  launch:
+    custom: 0
+    drift: 0
+    points: []
+    arrival: []
+    tint: 1
+    color: {r: 0.13333334, g: 1, b: 0.7294118, a: 1}
+    tail: 0.75
+  branches:
+  - title: "\u788E\u7389"
+    parent: -1
+    from: 0
+    layout: 2
+    copies: 21
+    spread: 68
+    angles: {x: 0, y: 0, z: 0}
+    target: {x: 0, y: 0, z: 0}
+    arc: 130
+    wait: 0
+    travel: 1.21
+    stagger: 0
+    scatterTime: 0.45
+    scatterSpace: 0
+    first: {x: 0, y: 6, z: 0}
+    second: {x: 0, y: 4, z: 0}
+    tint: {r: 1, g: 0.9607843, b: 0.89411765, a: 1}
+    light: 0.17
+    trail: 0.32
+    flower:
+      form:
+        shape: 3
+        angles: {x: 0, y: 0, z: 0}
+        offset: {x: 0, y: 0, z: 0}
+        thickness: 0
+        branches: 6
+        arc: 306
+        aspect: 1
+        gravity: 1
+        spin: 0
+        delay: 0
+        closed: 1
+        strokeStarts:
+        outline: []
+      id: 40
+      count: 24
+      radius: 24
+      life: 1.57
+      drag: 0.014
+      tail: 0.49
+      change: 0.23
+      start: {r: 1, g: 0.9607843, b: 0.89411765, a: 1}
+      end: {r: 0.44705883, g: 0.7490196, b: 1, a: 1}
+      reveal: {r: 1, g: 0.9607843, b: 0.89411765, a: 1}
+      second: 0.67
+      finale: {r: 0.44705883, g: 0.7490196, b: 1, a: 1}
+      third: 0.88
+      energy: 1.25
+      corona: 0.23
+      cutoff: 0.84
+      glint: 0.73
+  competition: 1
+  individualBurn: 1
+  colorSpread: 0.11
+  breakup: 0.57
+  extinction: 1.07
+  optics: 1
+  exposureLength: 1
+  lightSpread: 1
+  filament: 1
+  risingFlowers: 0
+  varyFlight: 1
+  launchSpread: 1.6
+  shear: {x: 1, y: 0.42}
+  gust: 1.15
+  slices: 13
+  seed: 10583
+  fibonacci: 0
+  height: 135
+  dust: 10
+  haze: 0.32
+  scatter: 0.018
+  ascent: 4.55
+  wind: {x: 1.9, y: -0.75}
+  gain: 1
+  layers:
+  - form:
+      shape: 0
+      angles: {x: 0, y: 0, z: 0}
+      offset: {x: 0, y: 0, z: 0}
+      thickness: 0
+      branches: 6
+      arc: 150
+      aspect: 1
+      gravity: 1
+      spin: 0
+      delay: 0
+      closed: 1
+      strokeStarts:
+      outline: []
+    id: 1
+    count: 329
+    radius: 75
+    life: 2.8
+    drag: 0.014
+    tail: 0.47
+    change: 0.23
+    start: {r: 0.13333334, g: 1, b: 0.7294118, a: 1}
+    end: {r: 0, g: 0.91764706, b: 1, a: 1}
+    reveal: {r: 0.13333334, g: 1, b: 0.7294118, a: 1}
+    second: 0.67
+    finale: {r: 0, g: 0.91764706, b: 1, a: 1}
+    third: 0.88
+    energy: 1.25
+    corona: 0.72
+    cutoff: 0.52
+    glint: 0
+  - form:
+      shape: 0
+      angles: {x: 0, y: 0, z: 0}
+      offset: {x: 0, y: 0, z: 0}
+      thickness: 0
+      branches: 6
+      arc: 150
+      aspect: 1
+      gravity: 1
+      spin: 0
+      delay: 0.23
+      closed: 1
+      strokeStarts:
+      outline: []
+    id: 2
+    count: 103
+    radius: 33
+    life: 2.8
+    drag: 0.014
+    tail: 0.15
+    change: 0.23
+    start: {r: 0.1254902, g: 0.3529412, b: 1, a: 1}
+    end: {r: 0.1254902, g: 1, b: 0.6862745, a: 1}
+    reveal: {r: 0.1254902, g: 0.3529412, b: 1, a: 1}
+    second: 0.67
+    finale: {r: 0.1254902, g: 1, b: 0.6862745, a: 1}
+    third: 0.88
+    energy: 1.25
+    corona: 0.23
+    cutoff: 0.84
+    glint: 0

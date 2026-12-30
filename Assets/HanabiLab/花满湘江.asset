@@ -1,0 +1,198 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c7d70ff685f6174987405913814cfc6, type: 3}
+  m_Name: "\u82B1\u6EE1\u6E58\u6C5F"
+  m_EditorClassIdentifier:
+  cues:
+  - shell: {fileID: 11400000, guid: dbecef329791b784ebc16d7030d7d064, type: 2}
+    label: "\u5E8F \xB7 \u8377\u5858"
+    time: 0.0039999485
+    tilt: 0
+    yaw: 0
+    fan: 0
+    spacing: 0
+    interval: 0
+    lineAngle: 0
+    count: 1
+    route: 0
+    muted: 0
+    pad: {x: 0, y: 0, z: 0}
+  - shell: {fileID: 11400000, guid: c339b6aecb050da4aa83ab99e6ef988e, type: 2}
+    label: "\u6C34\u5CB8\u5F00\u5C4F"
+    time: 1.1069999
+    tilt: 0
+    yaw: 0
+    fan: 12
+    spacing: 286
+    interval: 0
+    lineAngle: 0
+    count: 2
+    route: 1
+    muted: 0
+    pad: {x: 0, y: 0, z: 14}
+  - shell: {fileID: 11400000, guid: d8f4ad128107a5c4abeb72351553be48, type: 2}
+    label: "\u96E8\u8FC7\u6E58\u6C5F"
+    time: 3.46
+    tilt: 0
+    yaw: 0
+    fan: 14
+    spacing: 132
+    interval: 0.34
+    lineAngle: 0
+    count: 3
+    route: 2
+    muted: 0
+    pad: {x: 0, y: 0, z: 28}
+  - shell: {fileID: 11400000, guid: 644af7241740d224bb17e140d0e46c36, type: 2}
+    label: "\u5F69\u8679\u6620\u6C34"
+    time: 7.4610004
+    tilt: 0
+    yaw: 0
+    fan: 0
+    spacing: 0
+    interval: 0
+    lineAngle: 0
+    count: 1
+    route: 3
+    muted: 0
+    pad: {x: 0, y: 0, z: 0}
+  - shell: {fileID: 11400000, guid: 43df5542176792748846b6f5a042d36d, type: 2}
+    label: "\u91D1\u679D\u94F6\u82B1"
+    time: 7.8880005
+    tilt: 0
+    yaw: 0
+    fan: 8
+    spacing: 282
+    interval: 0
+    lineAngle: 0
+    count: 2
+    route: 4
+    muted: 0
+    pad: {x: 0, y: 0, z: 24}
+  - shell: {fileID: 11400000, guid: 376c6c7708748b44ca72f8d2bce162e9, type: 2}
+    label: "\u591C\u7A7A\u82B1\u56E2"
+    time: 9.3
+    tilt: 0
+    yaw: 0
+    fan: 18
+    spacing: 173
+    interval: 0.48
+    lineAngle: 0
+    count: 2
+    route: 5
+    muted: 0
+    pad: {x: 0, y: 0, z: 42}
+  - shell: {fileID: 11400000, guid: 4b9095fd4d2e036489123d6241323c4b, type: 2}
+    label: "\u51E4\u7FBD\u63A5\u529B"
+    time: 13.886001
+    tilt: 0
+    yaw: 0
+    fan: 12
+    spacing: 144
+    interval: 0.32
+    lineAngle: 0
+    count: 3
+    route: 6
+    muted: 0
+    pad: {x: 0, y: 0, z: 0}
+  - shell: {fileID: 11400000, guid: 1203885f4e383ca499575a1170d39c2c, type: 2}
+    label: "\u843D\u6708"
+    time: 15.829999
+    tilt: 0
+    yaw: 0
+    fan: 0
+    spacing: 0
+    interval: 0
+    lineAngle: 0
+    count: 1
+    route: 7
+    muted: 0
+    pad: {x: 0, y: 0, z: 0}
+  - shell: {fileID: 11400000, guid: ca494980d1fc9d34285d42614804a196, type: 2}
+    label: "\u7D2B\u85E4\u5782\u5CB8"
+    time: 16.16
+    tilt: 0
+    yaw: 0
+    fan: 6
+    spacing: 284
+    interval: 0
+    lineAngle: 0
+    count: 2
+    route: 8
+    muted: 0
+    pad: {x: 0, y: 0, z: 24}
+  - shell: {fileID: 11400000, guid: 4822857f9c7163249b5e4be4552dbb4e, type: 2}
+    label: "\u82B1\u5F00\u5BCC\u8D35"
+    time: 20.189999
+    tilt: 0
+    yaw: 0
+    fan: 0
+    spacing: 0
+    interval: 0
+    lineAngle: 0
+    count: 1
+    route: 9
+    muted: 0
+    pad: {x: 0, y: 0, z: 0}
+  - shell: {fileID: 11400000, guid: 350cd15ee5e865247b30810922b3abcc, type: 2}
+    label: "\u4E24\u7FFC\u91D1\u6842"
+    time: 20.86
+    tilt: 0
+    yaw: 0
+    fan: 21
+    spacing: 248
+    interval: 0
+    lineAngle: 0
+    count: 2
+    route: 10
+    muted: 0
+    pad: {x: 0, y: 0, z: 37}
+  - shell: {fileID: 11400000, guid: 390492d5d8abb9a42b1a6656dc3477fe, type: 2}
+    label: "\u7EC8\u7AE0 \xB7 \u91D1\u7011"
+    time: 25.060001
+    tilt: 0
+    yaw: 0
+    fan: 7
+    spacing: 140
+    interval: 0
+    lineAngle: 0
+    count: 3
+    route: 11
+    muted: 0
+    pad: {x: 0, y: 0, z: 52}
+  - shell: {fileID: 11400000, guid: df46dd6d271a344419238b0c9441b033, type: 2}
+    label: "\u7EC8\u7AE0 \xB7 \u7EA2\u91D1\u51A0"
+    time: 27.93
+    tilt: 0
+    yaw: 0
+    fan: 0
+    spacing: 0
+    interval: 0
+    lineAngle: 0
+    count: 1
+    route: 12
+    muted: 0
+    pad: {x: 0, y: 0, z: 0}
+  - shell: {fileID: 11400000, guid: c339b6aecb050da4aa83ab99e6ef988e, type: 2}
+    label: "\u7EC8\u7AE0 \xB7 \u4E24\u5CB8"
+    time: 31.137001
+    tilt: 0
+    yaw: 0
+    fan: 8
+    spacing: 279
+    interval: 0
+    lineAngle: 0
+    count: 2
+    route: 13
+    muted: 0
+    pad: {x: 0, y: 0, z: 10}
+  sky: 1

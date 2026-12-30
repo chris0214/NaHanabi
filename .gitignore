@@ -1,0 +1,9 @@
+/Library/
+/Temp/
+/Logs/
+/Obj/
+/UserSettings/
+/Assets/HanabiBaked*
+/Assets/SerializedUdonPrograms*
+*.csproj
+*.sln

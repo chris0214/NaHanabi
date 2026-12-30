@@ -1,0 +1,228 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f9f3ea481685ea459bb159830b7e861, type: 3}
+  m_Name: "\u5343\u8F6E\u63A5\u529B"
+  m_EditorClassIdentifier:
+  launch:
+    custom: 0
+    drift: 0
+    points: []
+    arrival: []
+    tint: 0
+    color: {r: 1, g: 0.75, b: 0.44, a: 1}
+    tail: 1
+  branches:
+  - title: "\u8FDC\u679D \xB7 \u6563\u91D1"
+    parent: -1
+    from: 0
+    layout: 2
+    copies: 16
+    spread: 78
+    angles: {x: 0, y: 0, z: 0}
+    target: {x: 0, y: -4, z: 0}
+    arc: 130
+    wait: 0
+    travel: 0.89
+    stagger: 0
+    scatterTime: 0.66
+    scatterSpace: 0.3
+    first: {x: 0, y: 5, z: 0}
+    second: {x: 0, y: 4, z: 0}
+    tint: {r: 1, g: 0.68, b: 0.31, a: 1}
+    light: 0.085
+    trail: 0.17
+    flower:
+      form:
+        shape: 0
+        angles: {x: 0, y: 0, z: 0}
+        offset: {x: 0, y: 0, z: 0}
+        thickness: 0
+        branches: 6
+        arc: 150
+        aspect: 1
+        gravity: 1
+        spin: 0
+        delay: 0
+        closed: 1
+        outline: []
+      id: 1
+      count: 58
+      radius: 19
+      life: 1.81
+      drag: 0.031
+      tail: 0.78
+      change: 0.19
+      start: {r: 0.87, g: 0.56, b: 0.16, a: 1}
+      end: {r: 1, g: 0.51, b: 0.09, a: 1}
+      reveal: {r: 1, g: 0.65, b: 0.15, a: 1}
+      second: 0.68
+      finale: {r: 0.83, g: 0.24, b: 0.07, a: 1}
+      third: 0.88
+      energy: 0.49
+      corona: 0
+      cutoff: 0.88
+      glint: 0.16
+  - title: "\u8FD1\u679D \xB7 \u7EC6\u9526"
+    parent: -1
+    from: 0
+    layout: 2
+    copies: 10
+    spread: 37
+    angles: {x: 58, y: 22, z: 50}
+    target: {x: -2, y: 2, z: 0}
+    arc: 130
+    wait: 0
+    travel: 0.84
+    stagger: 0
+    scatterTime: 0.65
+    scatterSpace: 0.42
+    first: {x: 0, y: 5, z: 0}
+    second: {x: 0, y: 4, z: 0}
+    tint: {r: 1, g: 0.68, b: 0.31, a: 1}
+    light: 0.04
+    trail: 0.18
+    flower:
+      form:
+        shape: 0
+        angles: {x: 0, y: 0, z: 0}
+        offset: {x: 0, y: 0, z: 0}
+        thickness: 0
+        branches: 6
+        arc: 150
+        aspect: 1
+        gravity: 1
+        spin: 0
+        delay: 0
+        closed: 1
+        outline: []
+      id: 1
+      count: 46
+      radius: 14
+      life: 1.53
+      drag: 0.031
+      tail: 0.62
+      change: 0.19
+      start: {r: 0.87, g: 0.56, b: 0.16, a: 1}
+      end: {r: 1, g: 0.51, b: 0.09, a: 1}
+      reveal: {r: 1, g: 0.65, b: 0.15, a: 1}
+      second: 0.68
+      finale: {r: 0.83, g: 0.24, b: 0.07, a: 1}
+      third: 0.88
+      energy: 0.42
+      corona: 0
+      cutoff: 0.88
+      glint: 0.16
+  - title: "\u679D\u68A2 \xB7 \u5782\u67F3"
+    parent: 0
+    from: 0
+    layout: 2
+    copies: 2
+    spread: 18
+    angles: {x: 0, y: 0, z: 0}
+    target: {x: 0, y: -5, z: 0}
+    arc: 130
+    wait: 0
+    travel: 0.56
+    stagger: 0
+    scatterTime: 0.51
+    scatterSpace: 0.73
+    first: {x: 0, y: 2, z: 0}
+    second: {x: 0, y: 1.5, z: 0}
+    tint: {r: 1, g: 0.68, b: 0.31, a: 1}
+    light: 0.2
+    trail: 0.26
+    flower:
+      form:
+        shape: 0
+        angles: {x: 0, y: 0, z: 0}
+        offset: {x: 0, y: 0, z: 0}
+        thickness: 0
+        branches: 6
+        arc: 150
+        aspect: 1
+        gravity: 1
+        spin: 0
+        delay: 0
+        closed: 1
+        outline: []
+      id: 1
+      count: 28
+      radius: 11
+      life: 1.43
+      drag: 0.031
+      tail: 0.64
+      change: 0.19
+      start: {r: 0.87, g: 0.56, b: 0.16, a: 1}
+      end: {r: 1, g: 0.51, b: 0.09, a: 1}
+      reveal: {r: 1, g: 0.65, b: 0.15, a: 1}
+      second: 0.68
+      finale: {r: 0.83, g: 0.24, b: 0.07, a: 1}
+      third: 0.88
+      energy: 0.38
+      corona: 0
+      cutoff: 0.88
+      glint: 0.16
+  competition: 1
+  individualBurn: 1
+  colorSpread: 0.14
+  breakup: 0.16
+  extinction: 1.07
+  optics: 1
+  exposureLength: 1
+  lightSpread: 1
+  filament: 1
+  risingFlowers: 0
+  varyFlight: 1
+  launchSpread: 1.6
+  shear: {x: 1, y: 0.42}
+  gust: 1.15
+  slices: 13
+  seed: 2026
+  fibonacci: 0
+  height: 116
+  dust: 12
+  haze: 0.25
+  scatter: 0.085
+  ascent: 4.55
+  wind: {x: 1.9, y: -0.75}
+  gain: 1
+  layers:
+  - form:
+      shape: 0
+      angles: {x: 0, y: 0, z: 0}
+      offset: {x: 0, y: 0, z: 0}
+      thickness: 0
+      branches: 6
+      arc: 150
+      aspect: 1
+      gravity: 1
+      spin: 0
+      delay: 0
+      closed: 1
+      outline: []
+    id: 1
+    count: 56
+    radius: 10
+    life: 0.78
+    drag: 0.031
+    tail: 0.22
+    change: 0.19
+    start: {r: 0.87, g: 0.56, b: 0.16, a: 1}
+    end: {r: 1, g: 0.51, b: 0.09, a: 1}
+    reveal: {r: 1, g: 0.65, b: 0.15, a: 1}
+    second: 0.68
+    finale: {r: 0.83, g: 0.24, b: 0.07, a: 1}
+    third: 0.88
+    energy: 0.77
+    corona: 0
+    cutoff: 0.88
+    glint: 0.16
